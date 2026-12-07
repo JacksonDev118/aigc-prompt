@@ -1,0 +1,38 @@
+标题：保脸一致性（换场景不换人）
+标签：角色, 一致性, 保脸, 图生图
+来源：自有产线 · 短剧2/重生换新郎/03-角色设计/重生前后脸部一致性_模型选型与保脸规程_v1.md
+适用场景：同一个人要出现在不同场景/不同服装/不同状态里，脸不能漂
+
+正文：
+Character consistency is the highest priority: the {性别} in {{参考图}} is the exact identity reference.
+Keep the face identical — same {脸型}, same {眼形和眼距}, same {内眼角形状}, same {鼻形和鼻头}, same {唇形}, same {下颌与下巴}, same {眉形}, same {肤色}, same {年龄}.
+Do not beautify, do not widen the face, do not sharpen the jaw, do not change ethnicity.
+
+{新场景与状态描写}。This is the only thing that changes: {明确交代哪里变了，例如 her long black hair now loose and damp instead of the neat updo in the reference}。
+
+{光线与镜头规格：焦段、光圈、色温、是否胶片颗粒}。
+Hands anatomically correct.
+no moustache, no beard, no CGI, no watermark.
+
+---
+【七条规程】
+1. 参考图只放一张。多图会互相稀释，脸反而漂。
+2. 第一段必须是身份锁，逐项点名，而不是笼统写 "same person"。
+   模型对 "same person" 的理解是「大致同类」，对「同内眼角形状」的理解才是「同一个人」。
+3. 必须写反向禁止句，否则模型默认开启美颜。
+4. 负面词写进正文，不要指望 --no 参数（多数模型不吃）。
+5. 第二段才写新场景，且必须交代「哪里变了」。不交代，模型会保留旧发型或旧服装。
+6. 手部单独加一句 Hands anatomically correct.
+7. 一次出 2 张，选脸更贴的那张。
+
+【选模型排序（同一张参考、同一段指令结构实测）】
+保脸 ★★★★★　{首选：参考图生图能力最强的那个}
+保脸 ★★★☆　构图更强但会美化脸型 —— 做构图参考可以，做脸基准不行
+保脸 ★★　参考图权重最低，实际等于「图当灵感、脸重新抽」—— 不要用它做一致性任务
+
+【最容易犯的错】
+脸抽对了就绝不重抽，只改错的地方。重抽等于换人。
+这是「精修」和「多抽几次总有一张好」两种策略的分水岭。
+
+【反复出现同一错误时】
+不是继续改提示词，是回去查参考素材。

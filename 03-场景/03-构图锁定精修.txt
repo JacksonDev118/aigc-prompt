@@ -1,0 +1,50 @@
+标题：构图锁定精修（保结构，只提质感）
+标签：场景, 精修, 图生图, 构图锁定
+来源：自有产线 · KSR秘密小道具/文献整理/场景优化提示词.txt
+适用场景：构图已经对了，但画面平淡、材质发糊、没有电影感
+
+正文：
+Re-render this reference image with the scene content strictly locked:
+composition, objects, figures, spatial layout, perspective and camera angle
+must remain exactly identical to the original — no new elements added, no elements removed.
+
+Apply only three enhancements:
+
+1. Light & contrast
+   A clear motivated key light direction; shadows pushed deeper while retaining readable detail;
+   layered highlights without clipping; the overall light ratio widened for dramatic tension.
+
+2. Material detail
+   Every surface follows physical truth — rough surfaces show grain, metal catches worn
+   anisotropic highlights, glass carries correct reflections, fabric shows fibers following
+   the folds. Detail appears only on meaningful surfaces, never smeared evenly across the frame.
+
+3. Cinematic feel
+   Rich, nuanced color gradation with natural transitions, deep and clean shadow tones,
+   a sense of optical depth in the space, like a single frame extracted from a feature film.
+
+Avoid: altered composition, added elements, plastic-looking surfaces, oversaturation,
+over-sharpening, halo bloom, dirty texture buildup, watermarks.
+
+---
+【这条为什么值钱】
+
+它解决的是「抽卡抽到构图对了，但画面不能用」这个高频状态。
+
+常规做法是重抽，但重抽会把构图也一起扔掉 —— 你等于从头来。
+这条锁死构图，只动光、材质、影调，成功率远高于重抽。
+
+【三件必须照抄的写法】
+
+1. "exactly identical to the original"
+   不能写 similar、close to、inspired by —— 模型会理解成「风格参考」。
+
+2. "no new elements added, no elements removed"
+   这一句和上一句是配套的。只写锁构图，模型仍会往画面里加东西。
+
+3. "detail appears only on meaningful surfaces, never smeared evenly across the frame"
+   这是防止 AI 味的核心句。不加，模型会给整张图铺一层均匀的细节噪点。
+
+【什么时候别用这条】
+构图本身就不对。这条锁构图，构图错了它只会把错的构图修得更精致。
+构图不对，回去改场景底图。

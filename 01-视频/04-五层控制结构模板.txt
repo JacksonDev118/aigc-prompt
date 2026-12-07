@@ -1,0 +1,63 @@
+标题：五层控制结构模板（多人多空间长镜头）
+标签：视频, 结构, 一镜到底, V2V
+来源：自有产线 · test-workbuddy/GPT Astra 6 + Blender + Higgsfield/03-提示词库/提示词结构模板.md
+适用场景：连续空间、多人协同、需要精确接缝（循环/穿镜/落地/露出）的镜头
+
+正文：
+Create a {时长}-second photorealistic live-action film: {一句话故事}.
+{16:9 | 画幅}, {时长}, {24fps}, {ONE continuous shot, no cuts | N cuts at ...}, {SFX only, NO MUSIC | original score}.
+
+REFERENCES —— 各管一件事
+<<<video_1>>> = previz: defines ALL structure — every framing, camera path, action timing. Its shapes and colors are placeholders, not visual targets.
+<<<image_1>>> = location: {地点与材料}. NOT a keyframe — its camera angle, framing and emptiness are not inherited.
+<<<image_2>>> = character: {脸/发/体型/服装}. 100% identity at every readable distance. The sheet's background, flat light and poses are not inherited. Appears exactly once.
+CONFLICT: where this text and <<<video_1>>> disagree on camera, cuts, positions or facing, <<<video_1>>> wins.
+
+MAPPING（previz 的颜色只是占位）
+{COLOR} box = {实物}, {材质细节}; never {最容易搞错的项}.
+
+STYLE / MATERIAL
+{材料学与摄影学实词}. NO lens flares, NO streaks, NO floating bokeh, NO CGI look, NON-IP.
+
+LIGHT
+{唯一光源} is the only source: {方向与色温}. Nothing else lights anyone — no lamp, spot, rim light, halo or flare.
+
+CAMERA
+{焦段态度}；{景深逻辑}；natural 180-degree shutter — {哪部分有运动模糊、哪部分必须锐利}.
+
+LOCKED TIMELINE — preserve previz motion 1:1, no re-staging, no retiming, no added cuts
+{0.0-a}s {事件}; {a-b}s {事件}; ...
+End state at {b}s: {必须对上的状态}.
+Authorized deviations, ONLY these: {1}; {2}; {3}.
+
+PERFORMANCE
+MOTIVE: {他为什么来}
+GOAL: {他想要什么}
+OBSTACLE: {什么在挡他}
+TACTIC: {他怎么绕过去}
+{逐段动作，与时间轴对齐}
+
+CONDITIONAL VISIBILITY
+{某物} EXISTS only {条件}，ENTERS frame for the first time at {时间}。
+
+PHYSICS
+{重量/动量/织物延迟/接地}. No floating, no rag-doll, no slow-motion.
+
+AUDIO — generated from zero, SFX only, NO MUSIC
+Key events: {事件 ~时间}; {事件 ~时间}; ...
+
+DIALOGUE — {语言}
+{起-止} {说话人}: "{台词}"（口型只属于他；其余人 resting lips，不借口型）
+No other speech, no narration, no on-screen text.
+
+HOLD
+{最不能破的 3–5 条，再列一次}
+
+---
+【六条常见错误】
+1. 只写「镜头缓慢推进，很有电影感」→ 模型无法变成帧级运动。交给 blocking 视频，文本只写「跟随 video_1」。
+2. 只给参考图，不写「不继承什么」→ 构图/影棚底/三视图排版全被抄进成片。每张图补一句 NOT inherited。
+3. 不写「授权偏离」→ 模型自行发明动作，返工。写 ONLY these 三条。
+4. 情绪形容词堆叠 → 无可执行性。换 MOTIVE/GOAL/OBSTACLE/TACTIC。
+5. 多人对话不写口型归属 → 全场所有人一起动嘴。每句绑唯一说话人 + 显式禁口型。
+6. 不声明有无音乐 → 默认铺一层免版税感垫乐。`SFX only, NO MUSIC` 必须写在规格行。

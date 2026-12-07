@@ -1,0 +1,42 @@
+标题：场景底图（3/4 视角 + 座位预置）
+标签：场景, 底图, 空间, 3-4视角
+来源：自有产线 · test-workbuddy/3-Step Workflow/01-提示词库/01-资产模板.md 模板 B
+适用场景：开拍前把空间定死；后面所有镜头都在这张图上加人、加光、加动作
+
+正文：
+Create a photorealistic cinematic location still, 16:9: {场景定性} at {时间/光位}.
+A wide three-quarter view from {机位所在的一侧} shows {必须看到的全部空间}.
+No people or readable text.
+
+{A 座位 + 色 + 材质} occupies the centre.
+To its left, beside {地标甲}, place {B 座位描述，含「无腿」这类可核对特征}.
+To the right of A, place {C 座位描述}.
+All three seats face {桌子/中心动作点} on {地面}.
+The tabletop holds exactly {数量} {物件} —— 宁少不多。
+Leave enough clear space around {中心动作点} to understand all three seats and to fit {后到的道具}.
+
+Behind {主座位}, {竖向结构：斜顶/天窗/高窗} filled with {色温对比}。
+{光源清单：吊灯 / 落地灯 / 串灯}，{色温与位置}。
+{背景地标清单} makes the space feel occupied without cluttering {中心动作点}。
+Deeper at right, {第二空间：开放厨房/走廊} has {材质与灯}.
+
+Restrict the main palette to {主色 3 个 + 点缀色 1 个}.
+{冷暖对比描述}。Fine restrained film grain, soft highlight rolloff and realistic {材质} texture.
+Only {允许入画的遮挡物} may intrude at the {方位} edge; it must not block the room.
+Keep the seating, table and background landmarks clearly legible.
+
+---
+【三条硬规则】
+
+1. 一律 3/4 视角。
+   正面平拍看着舒服，但一动镜头就没纵深可吃，出来的视频像纸片。
+
+2. 每个座位必须有背景地标。
+   这不是美术要求，是核对用参照物。镜头一转，你靠「天窗在谁身后」就能判断座位有没有错。
+
+3. 中心动作点周围要留空。
+   第一版最常见的翻车：前景柜子占了画面、茶几堆了杂物，结果后到的道具放不进去。
+
+【改布局的正确说法（一句话）】
+「{要改的东西} — 缩小/清空；keep the lighting and the rest of the room the same.」
+不要重写整段提示词，重写等于重抽，光会变、墙会变、全得重来。

@@ -1,0 +1,80 @@
+标题：运镜词汇速查（中英对照）
+标签：视频, 术语, 速查, 镜头语言
+来源：自有产线 · KSR秘密小道具/AI电影镜头提示词万能手册.md
+适用场景：写提示词时查词；不知道某个效果叫什么时翻这里
+
+正文：
+【景别】
+大远景 EWS — Extreme Wide Shot, tiny human figure, grand environment, awe-inspiring scale
+全景 WS — Wide Shot, full body in frame, environment dominates
+中全景 MWS — Medium Wide Shot, knees-up framing, gesture and posture visible
+中景 MS — Medium Shot, waist-up, balanced face and environment
+中近景 MCU — Medium Close-Up, chest-up, facial expression with hand gestures
+近景 CU — Close-Up, face fills frame, micro-expression capture
+特写 ECU — Extreme Close-Up, focused on eyes/lips or object detail
+大特写 BCU — Big Close-Up, extreme magnification, maximum emotional density
+过肩 OTS — Over-the-Shoulder, foreground shoulder framing subject, spatial power dynamic
+双人 Two Shot — two characters framed together, relationship and tension visible
+插入 Insert — close detail of object, narrative information
+
+【运镜】
+推 Dolly In — camera physically approaches subject, increasing emotional intensity
+拉 Dolly Out — camera moves away revealing environment, loneliness or departure
+跟拍 Tracking — camera moves parallel to or follows subject, fluid spatial traversal
+升降 Crane — vertical camera movement, revelation or emotional ascent
+摇 Pan — horizontal camera rotation from fixed position, scanning or revealing
+俯仰 Tilt — vertical camera rotation, power dynamics or architectural scale
+环绕 Orbit — 360° camera movement around subject, dramatic tension and ritual
+稳定器 Steadicam — stabilized smooth movement without tracks
+手持 Handheld — 晃动感，纪实质感，紧张或混乱
+航拍 Aerial — 上帝视角，规模感
+一镜到底 One-Shot — 不剪辑，空间连续
+滑动变焦 Dolly Zoom — 背景拉伸压缩，人物不变，眩晕与失衡
+鞭甩 Whip Pan — 高速摇，转场用
+荷兰角 Dutch Angle — 画面倾斜，不安与失衡
+
+【角度】
+俯拍 High Angle — 压缩人物，弱势
+仰拍 Low Angle — 放大人物，压迫感
+鸟瞰 Bird's Eye — 完全俯瞰，棋局感
+虫眼 Worm's Eye — 极低机位，超现实
+主观 POV — 观众即角色
+
+【光学】
+广角畸变 Wide-angle — 空间被推开，靠近感
+长焦压缩 Telephoto — 背景被拉近，人群密度
+浅景深 Shallow DOF — 主体分离，情绪聚焦
+深焦 Deep Focus — 全部清晰，群像与环境
+微距 Macro — 材质与细节
+变形宽银幕 Anamorphic — 横向光斑，电影感
+
+【光线】
+高调 High Key — 明亮低对比
+低调 Low Key — 暗部为主，高对比
+硬光 Hard Light — 明确阴影边缘
+柔光 Soft Light — 过渡柔和
+逆光 Backlight — 轮廓与剪影
+黄金时刻 Golden Hour — 低角度暖光
+蓝时刻 Blue Hour — 冷蓝，静默
+霓虹 Neon — 高饱和，都市夜
+明暗对比 Chiaroscuro — 戏剧性塑形
+伦勃朗光 Rembrandt — 单侧三角光
+实用光源 Practical Light — 画面内的灯，真实性
+体积光 Volumetric / God Rays — 光束可见
+
+【调色】
+暖调 Warm Tone / 冷调 Cool Tone / 互补色 Complementary / 类似色 Analogous
+单色 Monochromatic / 低饱和 Desaturated / 橙蓝 Teal & Orange / 跳漂 Bleach Bypass
+
+【构图】
+三分法 Rule of Thirds / 对称 Symmetrical / 引导线 Leading Lines
+框中框 Frame within Frame / 负空间 Negative Space / 对角线 Diagonal
+单点透视 One-point Perspective / 前景遮挡 Foreground Element
+
+【节奏】
+撞击蒙太奇 Collision Montage / 情感剪辑点 Emotional Cut / 跳切 Jump Cut
+声画对位 Audio-Visual Counterpoint / 定机位 Static Shot / 枕镜 Pillow Shot
+
+---
+用法：一份提示词里，景别 + 角度 + 运镜 + 光线各取一个，最多再补两个构图词。
+超过六个词，模型会开始丢约束。

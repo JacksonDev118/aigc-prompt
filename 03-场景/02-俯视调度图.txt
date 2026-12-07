@@ -1,0 +1,35 @@
+标题：俯视调度图（blocking map）
+标签：场景, 调度, 多人, 俯视图
+来源：自有产线 · test-workbuddy/3-Step Workflow/01-提示词库/01-资产模板.md 模板 C
+适用场景：三人以上同框、镜头要转要动的镜头，先把座次定死
+
+正文：
+Create a top-down overhead blocking diagram of {场景}, viewed from directly above.
+{房间轮廓形状} room outline, {桌子} centred, {座位数} seats positioned:
+{左：角色+颜色}　{上/远端：角色+颜色}　{右：角色+颜色}.
+Each seat holds one {餐盘/道具} directly in front of it.
+{共享物件} placed at the centre: {数量}。
+{手机/小道具} placed {方位} beside {角色}.
+Leave clear space around {头部区域} for the camera to rotate.
+FLAT overhead view, no perspective, clean readable shapes, {颜色} coded per figure.
+No text, no labels.
+
+---
+【为什么有效 —— 它同时固定了三件事】
+
+1. 数量：三个座位就是三个，模型没有加第四个的位置依据。
+2. 方位：色码给了模型一个「前后左右」的绝对坐标系，不用从文字里推。
+3. 朝向：座位相对桌子的角度，就是人物身体的朝向。
+
+【色码的前提】
+色码只能在视频提示词里以文字出现（orange = {角色A} on the left），
+不要指望模型去理解颜色语义。
+
+分工要清：
+- 俯视调度图 → 负责几何（数量/方位/朝向）
+- 实拍参考图 → 负责长相与材质
+- 色码 → 只是标签，不是美术
+
+【风险】
+调度图本身带风格（矢量、平面、图形化），会被模型当成美术风格吸收。
+所以它必须最后挂，让实拍参考图主导风格投票。

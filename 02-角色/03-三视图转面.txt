@@ -1,0 +1,34 @@
+标题：三视图转面 + 细节栏
+标签：角色, 三视图, 转面, 设计稿
+来源：自有产线 · 其他/提示词_卢 20260515.txt 第1、4、8条
+适用场景：需要中英文标注、要交付给美术或下游的正式角色设计稿
+
+正文：
+生成角色转面图，三视图（正面、侧面、背面），所有元素与参考图完全一致：
+
+布局结构：
+1. 左栏：三个全身视图，分别标注「正面」「侧面」「背面」
+2. 中栏：「各个部位特写」（头部、手部、腿部、鞋子）+「内着设计特写」（服装）
+3. 右栏：「细节特写」（领子、袖口、腰带）；表情变化：{表情A}、{表情B}、{表情C}；多角度{关键配饰}特写；{鞋/靴}拉链特写
+
+纯白色背景，清晰的中文标签，专业的角色设计稿，无多余元素，所有细节均与参考图 1:1 一致。
+
+---
+变体 A · 四视图水平排列（无标注版）：
+采用四视图水平排列：（正面全身）、（背面全身）、（侧面全身）、（面部正面特写：1.5倍），完整展示人物造型与服装细节。
+参数词：写实风格，产品摄影，浅景深，柔和布光，暖色调，高细节，8K 分辨率，无文字，无水印。
+
+变体 B · 中英混排版（适合喂给不认识中文的模型）：
+One image containing:
+LEFT: Upper body close-up portrait, facing the camera.
+RIGHT: Full-body three-view drawing, showing the front, side and back.
+Maintain the exact same facial features, face shape, skin tone and body proportions as the original.
+The rendering style of all views must be consistent and match the original reference.
+
+---
+【三视图和四宫格的区别 —— 别用混】
+三视图：给「人」看的设计稿。有标注、有细节栏，用于交付和评审。
+四宫格：给「模型」看的一致性锚。无标注、四格同一张脸，用来锁住后续生成。
+
+要生成视频素材，用四宫格。
+要给别人交设计说明，用三视图。
